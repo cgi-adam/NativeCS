@@ -2,9 +2,9 @@ using Tools.IO;
 
 namespace Game.PokemonSimulator.Battling.Controllers;
 
-internal unsafe struct ActionPanelController
+internal unsafe struct HumanController
 {
-    internal TurnAction GetPlayerChoice()
+    internal static TurnAction GetChoice()
     {
         TypeWriter.PrintLine("Choose an Action\n"u8);
         NativeConsole.Write("[1] "u8);
@@ -34,14 +34,6 @@ internal unsafe struct ActionPanelController
                 GameManager._instance.Quit();
                 break;
         }
-
-        return action;
-    }
-
-    internal TurnAction GetEnemyChoice()
-    {
-        TurnAction action = new TurnAction();
-        action.type = ActionType.Attack;
 
         return action;
     }

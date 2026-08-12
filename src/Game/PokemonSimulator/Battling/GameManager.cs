@@ -14,20 +14,24 @@ internal unsafe struct GameManager
     internal TurnAction enemyAction;
 
     private TurnResolver turnResolver;
-
     private BattlingSimulator battlingSimulator;
-    private ActionPanelController actionPanelController;
+
+    private delegate*<TurnAction> _p1Brain;
+    private delegate*<TurnAction> _p2Brain;
 
     internal void Start()
     {
         _status = GameStatus.Active;
 
+        _p1Brain = &HumanController.GetChoice;
+        _p2Brain = &AIController.GetChoice;
+
         while (_status == GameStatus.Active)
         {
             battlingSimulator.RenderBattleScreen();
 
-            playerAction = actionPanelController.GetPlayerChoice();
-            enemyAction = actionPanelController.GetEnemyChoice();
+            playerAction = _p1Brain();
+            enemyAction = _p2Brain();
 
             turnResolver.ResolveTurn(playerAction, enemyAction);
             BattlingSimulator.IncreaseTurnCounter();
