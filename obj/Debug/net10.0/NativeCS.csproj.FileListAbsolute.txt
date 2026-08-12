@@ -12,3 +12,4 @@ C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\refint\Nati
 C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.pdb
 C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.genruntimeconfig.cache
 C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\ref\NativeCS.dll
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.sourcelink.json

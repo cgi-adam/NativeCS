@@ -9,38 +9,28 @@ internal unsafe struct GameManager
 {
     internal static GameManager _instance;
     internal GameStatus _status;
-    private BattleMode _currentMode;
+
+    internal TurnAction playerAction;
+    internal TurnAction enemyAction;
+
+    private TurnResolver turnResolver;
 
     private BattlingSimulator battlingSimulator;
     private ActionPanelController actionPanelController;
-    private FightController fightController;
-    private ItemController itemController;
-    private SwitchController switchController;
 
     internal void Start()
     {
         _status = GameStatus.Active;
-        _currentMode = BattleMode.Start;
 
         while (_status == GameStatus.Active)
         {
             battlingSimulator.RenderBattleScreen();
 
-            switch (_currentMode)
-            {
-                case BattleMode.Start:
-                    actionPanelController.Render();
-                    break;
-                case BattleMode.Fight:
-                    fightController.Render();
-                    break;
-                case BattleMode.Items:
-                    itemController.Render();
-                    break;
-                case BattleMode.Switch:
-                    switchController.Render();
-                    break;
-            }
+            playerAction = actionPanelController.GetPlayerChoice();
+            enemyAction = actionPanelController.GetEnemyChoice();
+
+            turnResolver.ResolveTurn(playerAction, enemyAction);
+            BattlingSimulator.IncreaseTurnCounter();
         }
 
         NativeConsole.Clear();
@@ -54,11 +44,6 @@ internal unsafe struct GameManager
         {
             battlingSimulator.Defeat();
         }
-    }
-
-    internal void SetBattleMode(BattleMode modeToLoad)
-    {
-        _currentMode = modeToLoad;
     }
 
     internal void VerifyHealth()

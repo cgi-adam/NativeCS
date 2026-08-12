@@ -4,7 +4,7 @@ namespace Game.PokemonSimulator.Battling.Controllers;
 
 internal unsafe struct ActionPanelController
 {
-    internal void Render()
+    internal TurnAction GetPlayerChoice()
     {
         TypeWriter.PrintLine("Choose an Action\n"u8);
         NativeConsole.Write("[1] "u8);
@@ -17,21 +17,32 @@ internal unsafe struct ActionPanelController
         NativeConsole.Write("> "u8);
 
         i32 choice = NativeConsole.ReadInt();
+        TurnAction action = new TurnAction();
 
         switch (choice)
         {
             case 1:
-                GameManager._instance.SetBattleMode(BattleMode.Fight);
+                action.type = ActionType.Attack;
                 break;
             case 2:
-                GameManager._instance.SetBattleMode(BattleMode.Items);
+                action.type = ActionType.Item;
                 break;
             case 3:
-                GameManager._instance.SetBattleMode(BattleMode.Switch);
+                action.type = ActionType.Switch;
                 break;
             default:
                 GameManager._instance.Quit();
                 break;
         }
+
+        return action;
+    }
+
+    internal TurnAction GetEnemyChoice()
+    {
+        TurnAction action = new TurnAction();
+        action.type = ActionType.Attack;
+
+        return action;
     }
 }

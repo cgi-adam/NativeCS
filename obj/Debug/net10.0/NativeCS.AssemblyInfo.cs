@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NativeCS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2ed99d7f569f2784d3e2b3d63acd79ea09af4c1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4ed33d064a615f28c7bb352d973fbc622f895d5d")]
 [assembly: System.Reflection.AssemblyProductAttribute("NativeCS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NativeCS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
