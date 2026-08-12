@@ -1,0 +1,14 @@
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\bin\Debug\net10.0\NativeCS.exe
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\bin\Debug\net10.0\NativeCS.deps.json
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\bin\Debug\net10.0\NativeCS.runtimeconfig.json
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\bin\Debug\net10.0\NativeCS.dll
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\bin\Debug\net10.0\NativeCS.pdb
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.AssemblyInfoInputs.cache
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.AssemblyInfo.cs
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.csproj.CoreCompileInputs.cache
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.dll
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\refint\NativeCS.dll
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.pdb
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\NativeCS.genruntimeconfig.cache
+C:\Users\pixel\OneDrive\Dokumenter\GitHub\NativeCS\obj\Debug\net10.0\ref\NativeCS.dll
