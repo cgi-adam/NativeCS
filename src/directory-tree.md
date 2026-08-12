@@ -1,17 +1,4 @@
-﻿Project:
-- Title: Detachment Echo
-- Development Age: 498 days, 19 hours
-
-Codebase Size:
-- C# Files: 25
-- Lines of Code: 957
-
-Code Metrics:
-- Average File Size: 38 lines
-- Largest Script: NativeConsole.cs (228 lines)
-- Largest Class:  (0 lines)
-
-src/
+﻿src/
 ├── Game/
 │   ├── PokemonSimulator/
 │   │   ├── Battling/
