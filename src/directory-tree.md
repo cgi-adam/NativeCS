@@ -6,10 +6,9 @@
 │   │   │   ├── BattleMode.cs
 │   │   │   ├── BattlingSimulator.cs
 │   │   │   ├── Controllers/
-│   │   │   │   ├── ActionPanelController.cs
-│   │   │   │   ├── FightController.cs
-│   │   │   │   ├── ItemController.cs
-│   │   │   │   └── SwitchController.cs
+│   │   │   │   ├── AIController.cs
+│   │   │   │   ├── DumbAIIController.cs
+│   │   │   │   └── HumanController.cs
 │   │   │   ├── GameStatus.cs
 │   │   │   ├── TurnAction.cs
 │   │   │   ├── TurnResolver.cs

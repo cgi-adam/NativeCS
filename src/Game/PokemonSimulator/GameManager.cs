@@ -24,7 +24,7 @@ internal unsafe struct GameManager
         _status = GameStatus.Active;
 
         _p1Brain = &HumanController.GetChoice;
-        _p2Brain = &AIController.GetChoice;
+        _p2Brain = &DumbAIController.GetChoice;
 
         while (_status == GameStatus.Active)
         {

@@ -5,14 +5,27 @@ namespace Game.PokemonSimulator.Battling;
 
 internal unsafe struct TurnResolver
 {
-    internal void ResolveTurn(TurnAction pAction, TurnAction eAction)
+    internal void ResolveTurn(TurnAction playerAction, TurnAction enemyAction)
     {
-        if (pAction.type == ActionType.Item && eAction.type == ActionType.Attack)
+        if (playerAction.type == ActionType.Item && enemyAction.type == ActionType.Attack)
         {
             ExecuteItem(PokemonPool._instance._myPkmn);
             ExecuteAttack(PokemonPool._instance._enemyPkmn, PokemonPool._instance._myPkmn);
         }
-        else if (pAction.type == ActionType.Attack && eAction.type == ActionType.Attack)
+
+        if (playerAction.type == ActionType.Attack && enemyAction.type == ActionType.Item)
+        {
+            ExecuteItem(PokemonPool._instance._enemyPkmn);
+            ExecuteAttack(PokemonPool._instance._myPkmn, PokemonPool._instance._enemyPkmn);
+        }
+
+        if (playerAction.type == ActionType.Item && enemyAction.type == ActionType.Item)
+        {
+            ExecuteItem(PokemonPool._instance._myPkmn);
+            ExecuteItem(PokemonPool._instance._enemyPkmn);
+        }
+
+        else if (playerAction.type == ActionType.Attack && enemyAction.type == ActionType.Attack)
         {
             /* --- IF PLAYER IS FASTER --- */
             if (PokemonPool._instance._myPkmn->_spd >= PokemonPool._instance._enemyPkmn->_spd)
@@ -70,7 +83,6 @@ internal unsafe struct TurnResolver
 
     private void ExecuteItem(Pokemon* target)
     {
-
         NativeConsole.Clear();
 
         i16 superPotionHealAmount = 50;
@@ -82,7 +94,7 @@ internal unsafe struct TurnResolver
             pkmnToHeal->_hpCurrent = pkmnToHeal->_hpMax;
         }
 
-        TypeWriter.Print("You used a Super Potion on "u8);
+        TypeWriter.Print("Used a Super Potion on "u8);
         TypeWriter.Print(PokemonPool._instance._myPkmn->_name);
         TypeWriter.Print("."u8);
         NativeConsole.Freeze(Configs.TEXT_FREEZE_TIMER);
