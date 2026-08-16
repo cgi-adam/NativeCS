@@ -1,22 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "auMVu/gtlYw=",
+  "dgSpecHash": "cBlpz5tIgy8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\pixel\\OneDrive\\Dokumenter\\GitHub\\NativeCS\\NativeCS.csproj",
+  "projectFilePath": "/home/adam/Projects/NativeCS/NativeCS.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\pixel\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\10.0.2\\microsoft.dotnet.ilcompiler.10.0.2.nupkg.sha512",
-    "C:\\Users\\pixel\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.2\\microsoft.net.illink.tasks.10.0.2.nupkg.sha512",
-    "C:\\Users\\pixel\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.2\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.2.nupkg.sha512"
+    "/home/adam/.nuget/packages/microsoft.dotnet.ilcompiler/10.0.10/microsoft.dotnet.ilcompiler.10.0.10.nupkg.sha512",
+    "/home/adam/.nuget/packages/microsoft.net.illink.tasks/10.0.10/microsoft.net.illink.tasks.10.0.10.nupkg.sha512",
+    "/home/adam/.nuget/packages/runtime.linux-x64.microsoft.dotnet.ilcompiler/10.0.10/runtime.linux-x64.microsoft.dotnet.ilcompiler.10.0.10.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
-      "projectPath": "C:\\Users\\pixel\\OneDrive\\Dokumenter\\GitHub\\NativeCS\\NativeCS.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Users\\pixel\\OneDrive\\Dokumenter\\GitHub\\NativeCS\\NativeCS.csproj",
-      "targetGraphs": []
-    }
-  ]
+  "logs": []
 }

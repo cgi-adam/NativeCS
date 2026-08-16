@@ -5,9 +5,10 @@ using Tools.IO;
 NativeConsole.Clear();
 
 
-// Game.PokemonSimulator.Boot pkmnSim = new Game.PokemonSimulator.Boot();
-// pkmnSim.StartGame();
+ Game.PokemonSimulator.Boot pkmnSim = new Game.PokemonSimulator.Boot();
+ pkmnSim.StartGame();
 
+/*
 NativeList<i32> numbers = new NativeList<i32>(20);
 for (int i = 0; i <= numbers.Count; i++)
 {
@@ -17,7 +18,6 @@ for (int i = 0; i <= numbers.Count; i++)
 NativeConsole.WriteLine("Ole"u8);
 NativeConsole.WriteLine((i32)numbers.Count);
 
-/*
 Console.WriteLine("Danger lies here");
 
 NativeList<i32> list = new NativeList<i32>(4);
